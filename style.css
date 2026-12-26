@@ -76,7 +76,7 @@ main {
 
 .home {
   display: grid;
-  grid-template-columns: minmax(0, 1fr) 340px;
+  grid-template-columns: minmax(0, 1fr) 280px;
   align-items: center;
   gap: 50px;
   min-height: 620px;
@@ -111,8 +111,8 @@ main {
 ========================= */
 
 .portrait {
-  width: 340px;
-  height: 300px;
+  width: 280px;
+  height: 247px;
   max-width: 100%;
   overflow: hidden;
   margin-left: auto;
@@ -301,8 +301,8 @@ main {
   }
 
   .portrait {
-    width: 280px;
-    height: 247px;
+    width: 240px;
+    height: 212px;
     margin: 0 auto;
   }
 
